@@ -1,4 +1,4 @@
-*Akarith - local ai assistant ig
+**Akarith - local ai assistant ig**
 
 this is my first project that involves local ai, stt and tts.
 this was build on purpose that is to interract to people (later) on chat streams.
