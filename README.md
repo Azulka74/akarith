@@ -1,4 +1,4 @@
-#Akarith
+*Akarith - local ai assistant ig
 
 this is my first project that involves local ai, stt and tts.
 this was build on purpose that is to interract to people (later) on chat streams.
@@ -15,5 +15,4 @@ to clear out some boredoom too i guess.
 * `kokoro` → `pip install kokoro`
 
 **Notes:**
-
-* only known (things that i remember having to install)
+those are the only known pip (things that i remember having to install)
