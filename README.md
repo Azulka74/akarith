@@ -7,7 +7,7 @@ to clear out some boredoom too i guess.
 **Third-party (install via pip):**
 
 * `ollama` → `pip install ollama`
-* `requests` → `pip install requests`
+* `requests` → `pip install requests` (i dont think its necessary now bcz i havent implemented the get chat request thingy)
 * `torch` → `pip install torch`
 * `sounddevice` → `pip install sounddevice`
 * `numpy` → `pip install numpy`
