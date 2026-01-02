@@ -1,6 +1,3 @@
-# stt.py — hard-segmented, non-leaking, hallucination-resistant STT
-# guarantees: one yield == one finished human utterance
-
 import sounddevice as sd
 import numpy as np
 import queue
@@ -132,3 +129,4 @@ def stt_stream():
 
                 # hard reset — NO LEAKS
                 buffer = np.empty((0, CHANNELS), dtype=np.float32)
+
