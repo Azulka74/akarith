@@ -19,3 +19,4 @@ to clear out some boredoom too i guess.
 
 **Notes:**
 those are the only known pip (things that i remember having to install)
+current file size is 6,7GB
