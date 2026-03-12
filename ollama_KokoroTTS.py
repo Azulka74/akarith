@@ -10,7 +10,7 @@ import sounddevice as sd
 # =========================
 # CONFIG
 # =========================
-MODEL = "akarith"
+MODEL = "tyllama/kevin:latest"
 MAX_TURNS = 8 # how many back-and-forth exchanges to keep in history
 
 MEMORY_FILE = Path("memory.json")
